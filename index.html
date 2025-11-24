@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Popuri Rakesh | .NET Full Stack Developer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- All styling is inside this HTML file -->
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #0f172a;
+            color: #e5e7eb;
+            line-height: 1.6;
+        }
+
+        a {
+            color: #38bdf8;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1d4ed8, #0f172a);
+            padding: 2rem 1.5rem 3rem 1.5rem;
+            text-align: center;
+            border-bottom: 1px solid #1f2937;
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            margin-bottom: 0.4rem;
+        }
+
+        header h2 {
+            font-size: 1rem;
+            font-weight: normal;
+            color: #cbd5f5;
+            margin-bottom: 0.8rem;
+        }
+
+        header p {
+            max-width: 700px;
+            margin: 0.5rem auto 1.5rem auto;
+            color: #e5e7eb;
+        }
+
+        .tagline {
+            display: inline-block;
+            padding: 0.3rem 0.7rem;
+            border-radius: 999px;
+            background: rgba(15,23,42,0.4);
+            border: 1px solid rgba(148,163,184,0.6);
+            font-size: 0.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .header-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.8rem;
+            margin-top: 0.5rem;
+        }
+
+        .btn-link {
+            padding: 0.45rem 0.9rem;
+            border-radius: 999px;
+            border: 1px solid #60a5fa;
+            font-size: 0.85rem;
+            color: #e5e7eb;
+            background: rgba(15,23,42,0.7);
+        }
+
+        .btn-link:hover {
+            background: #1d4ed8;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: -1.8rem auto 3rem auto;
+            padding: 0 1rem;
+        }
+
+        .card {
+            background: #020617;
+            border-radius: 0.8rem;
+            padding: 1.5rem 1.3rem;
+            border: 1px solid #1e293b;
+            margin-bottom: 1.3rem;
+            box-shadow: 0 18px 40px rgba(15, 23, 42, 0.7);
+        }
+
+        .card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 0.8rem;
+            color: #e5e7eb;
+        }
+
+        .card p {
+            font-size: 0.95rem;
+            color: #d1d5db;
+        }
+
+        .section-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1rem;
+        }
+
+        .pill-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4rem;
+            margin-top: 0.7rem;
+        }
+
+        .pill {
+            font-size: 0.8rem;
+            padding: 0.25rem 0.6rem;
+            border-radius: 999px;
+            border: 1px solid #4b5563;
+            background: #020617;
+            color: #e5e7eb;
+        }
+
+        .project {
+            border-radius: 0.7rem;
+            border: 1px solid #111827;
+            padding: 0.9rem 0.9rem 0.8rem 0.9rem;
+            background: #020617;
+            margin-bottom: 0.6rem;
+        }
+
+        .project h4 {
+            margin-bottom: 0.3rem;
+            font-size: 1rem;
+            color: #e5e7eb;
+        }
+
+        .project small {
+            display: block;
+            font-size: 0.75rem;
+            color: #9ca3af;
+            margin-bottom: 0.4rem;
+        }
+
+        .project ul {
+            margin-left: 1.1rem;
+            font-size: 0.88rem;
+            color: #d1d5db;
+        }
+
+        .project ul li {
+            margin-bottom: 0.2rem;
+        }
+
+        .two-col {
+            display: grid;
+            grid-template-columns: 2.1fr 1.3fr;
+            gap: 1.2rem;
+        }
+
+        .contact-item {
+            margin-bottom: 0.4rem;
+            font-size: 0.9rem;
+        }
+
+        footer {
+            text-align: center;
+            font-size: 0.8rem;
+            color: #6b7280;
+            padding: 1.4rem 0 2rem 0;
+            border-top: 1px solid #111827;
+        }
+
+        @media (max-width: 768px) {
+            header {
+                padding: 1.7rem 1rem 2.4rem 1rem;
+            }
+
+            header h1 {
+                font-size: 1.7rem;
+            }
+
+            main {
+                margin-top: -1.2rem;
+            }
+
+            .two-col {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="tagline">.NET Full Stack Developer • Flutter • APIs • Cloud</div>
+    <h1>Popuri Rakesh</h1>
+    <h2>.NET Full Stack Developer | ASP.NET Core • Web API • SQL • Flutter (GetX) • Azure DevOps</h2>
+    <p>
+        I build real-world applications using .NET, APIs, Flutter, IoT (WLED), and AI/ML.
+        From IoT onboarding and chat applications to auction automation and ML models,
+        I focus on clean architecture, performance, and practical solutions.
+    </p>
+    <div class="header-links">
+        <!-- Replace # with your actual links -->
+        <a href="#" class="btn-link" target="_blank">LinkedIn</a>
+        <a href="#" class="btn-link" target="_blank">GitHub</a>
+        <a href="#projects" class="btn-link">View Projects</a>
+        <a href="#contact" class="btn-link">Contact Me</a>
+    </div>
+</header>
+
+<main>
+
+    <!-- About + Skills -->
+    <section class="card" id="about">
+        <div class="two-col">
+            <div>
+                <h3>About Me</h3>
+                <p>
+                    I am an enthusiastic .NET Full Stack Developer with experience across Web, Mobile, APIs,
+                    IoT, and AI/ML. I work with ASP.NET Core, MVC, Web API, ADO.NET, Entity Framework, SQL Server,
+                    Flutter (GetX/Provider), and Azure DevOps.
+                </p>
+                <br>
+                <p>
+                    I enjoy designing scalable backends, building responsive UIs, integrating external APIs,
+                    and automating workflows. I’m also constantly learning cloud technologies (Azure),
+                    ML.NET, and modern DevOps practices to deliver production-ready solutions.
+                </p>
+            </div>
+
+            <div>
+                <h3>Key Skills</h3>
+                <div class="pill-list">
+                    <span class="pill">C#</span>
+                    <span class="pill">ASP.NET Core</span>
+                    <span class="pill">ASP.NET MVC</span>
+                    <span class="pill">Web API</span>
+                    <span class="pill">ADO.NET</span>
+                    <span class="pill">Entity Framework Core</span>
+                    <span class="pill">SQL Server</span>
+                    <span class="pill">Stored Procedures</span>
+                    <span class="pill">Flutter</span>
+                    <span class="pill">GetX</span>
+                    <span class="pill">Provider</span>
+                    <span class="pill">Node.js</span>
+                    <span class="pill">Socket.IO</span>
+                    <span class="pill">Azure DevOps</span>
+                    <span class="pill">ML.NET</span>
+                    <span class="pill">WLED / IoT</span>
+                    <span class="pill">REST APIs</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience / What I Do -->
+    <section class="card">
+        <h3>What I Do</h3>
+        <div class="section-grid">
+            <div>
+                <h4>Backend & APIs</h4>
+                <p>
+                    Design and develop RESTful APIs using ASP.NET Core and Web API, with clean separation of
+                    layers, DTOs, validations, and proper error handling. Strong experience with ADO.NET,
+                    EF Core, and SQL Server stored procedures.
+                </p>
+            </div>
+            <div>
+                <h4>Mobile & Frontend</h4>
+                <p>
+                    Build cross-platform mobile applications using Flutter and GetX/Provider for state
+                    management. Focus on responsive layout, reusable widgets, and smooth user experience.
+                </p>
+            </div>
+            <div>
+                <h4>IoT, AI & Automation</h4>
+                <p>
+                    Integrate IoT devices like WLED over Wi-Fi, build ML.NET models, and connect apps
+                    with AI/LLM APIs for intelligent features. Automate flows such as auction creation,
+                    chat systems, and voice assistants.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="card" id="projects">
+        <h3>Selected Projects</h3>
+
+        <article class="project">
+            <h4>BigPig – IoT + Flutter App (WLED Integration)</h4>
+            <small>Flutter • GetX • WiFi-IoT • HTTP • WLED</small>
+            <ul>
+                <li>Developed a Flutter app to onboard and control WLED IoT devices over Wi-Fi.</li>
+                <li>Implemented scanning, auto-connection, and sending home network credentials to WLED AP.</li>
+                <li>Added detailed diagnostic logging for Android 13+ (permissions, networks, failures).</li>
+            </ul>
+        </article>
+
+        <article class="project">
+            <h4>Real-Time Chat Application</h4>
+            <small>Flutter • GetX • Node.js • Express • Socket.IO</small>
+            <ul>
+                <li>Created a real-time chat app with login/signup, user profiles, and secure authentication.</li>
+                <li>Implemented live messaging, typing indicators, user online/offline presence, and media support.</li>
+                <li>Designed REST APIs for authentication and used Socket.IO for live chat events.</li>
+            </ul>
+        </article>
+
+        <article class="project">
+            <h4>Shopify Auction Automation – Webkul Integration</h4>
+            <small>ASP.NET Core • Web API • SQL Server • Webkul Auction API</small>
+            <ul>
+                <li>Integrated Shopify with Webkul Product Auction API to auto-create auctions from added products.</li>
+                <li>Handled token/session expiry with auto-retry logic and strong error handling.</li>
+                <li>Implemented support for auction image upload and generated Swagger API documentation.</li>
+            </ul>
+        </article>
+
+        <article class="project">
+            <h4>Voice AI Desktop Assistant</h4>
+            <small>WPF • .NET • Vosk STT • System.Speech TTS • GPT API</small>
+            <ul>
+                <li>Built a WPF desktop voice assistant with offline speech-to-text using Vosk.</li>
+                <li>Used System.Speech for text-to-speech responses and integrated GPT for conversation logic.</li>
+                <li>Created a modern UI with continuous listening mode and basic command execution.</li>
+            </ul>
+        </article>
+
+        <article class="project">
+            <h4>ML.NET House Price Prediction</h4>
+            <small>ML.NET • C# • Regression</small>
+            <ul>
+                <li>Trained a regression model to predict house prices using features like area and location.</li>
+                <li>Evaluated R² and RMSE, and exported the trained model for production use.</li>
+                <li>Integrated prediction into a .NET API to serve pricing suggestions.</li>
+            </ul>
+        </article>
+
+        <article class="project">
+            <h4>Role-Based Access Control (RBAC) System</h4>
+            <small>ASP.NET Core MVC • ADO.NET • SQL Server Stored Procedures</small>
+            <ul>
+                <li>Implemented users, roles, permissions, and dynamic menu rendering based on role.</li>
+                <li>Used stored procedures for secure CRUD operations and permission checks.</li>
+                <li>Built a simple admin panel for user and role management.</li>
+            </ul>
+        </article>
+    </section>
+
+    <!-- Contact -->
+    <section class="card" id="contact">
+        <h3>Contact</h3>
+        <p>If you’d like to collaborate, hire, or discuss a project, feel free to reach out.</p>
+        <br>
+        <div class="contact-item">
+            <strong>Email:</strong> <a href="mailto:your.email@example.com">your.email@example.com</a>
+        </div>
+        <div class="contact-item">
+            <strong>LinkedIn:</strong> <a href="#" target="_blank">linkedin.com/in/your-profile</a>
+        </div>
+        <div class="contact-item">
+            <strong>GitHub:</strong> <a href="#" target="_blank">github.com/your-github</a>
+        </div>
+        <br>
+        <p>
+            Replace the placeholders above with your real email, LinkedIn, and GitHub links.
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    © <span id="year">2025</span> • Popuri Rakesh • .NET Full Stack Developer
+</footer>
+
+<!-- Tiny inline script just to update year (still inside this HTML file) -->
+<script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
